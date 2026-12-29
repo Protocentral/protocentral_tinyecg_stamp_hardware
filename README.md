@@ -1,6 +1,6 @@
 # Protocentral tinyECG Stamp — Hardware
 
-![tinyECG Stamp pinout](assets/protocentral-tinyecg-stamp-max30001-pinout.svg)
+<img src="assets/protocentral-tinyecg-stamp-max30001-angle.jpg" alt="Protocentral tinyECG Stamp module, angled view" width="600">
 
 Open-source hardware design files for the **Protocentral tinyECG Stamp**, a 10.2 × 14.1 mm solder-down module that adds single-lead ECG and respiration to your own board. It carries the [Analog Devices MAX30001](https://www.analog.com/en/products/max30001.html), its 1.8 V regulator, a 32.768 kHz clock and the electrode input network. It needs a host microcontroller.
 
@@ -20,6 +20,10 @@ Open-source hardware design files for the **Protocentral tinyECG Stamp**, a 10.2
 - **Logic supply (VIO):** 1.65–3.6 V. 5 V logic needs a level shifter
 - **Interface:** SPI mode 0, two open-drain interrupts
 - **Board:** 10.2 × 14.1 mm, 0.8 mm thick, 6 layers, 20 castellated pads at 1.27 mm pitch
+
+## Pinout
+
+![tinyECG Stamp pinout](assets/protocentral-tinyecg-stamp-max30001-pinout.svg)
 
 ## Using the module on your board
 
