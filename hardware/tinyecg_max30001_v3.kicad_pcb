@@ -2131,7 +2131,7 @@
 				)
 			)
 		)
-		(property "Value" "200k"
+		(property "Value" "10k"
 			(at 0 1.17 180)
 			(layer "F.Fab")
 			(uuid "d72a4497-a3e3-446f-aedd-c26c33826dcc")

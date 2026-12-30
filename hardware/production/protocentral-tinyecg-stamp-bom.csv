@@ -10,7 +10,7 @@
 "J1","HOST","tinyecg_max30001_v3:Castellated_1x10_P1.27mm","","","","1",""
 "J2","ELECTRODES","tinyecg_max30001_v3:Castellated_1x10_P1.27mm","","","","1",""
 "R1,R2","10k","Resistor_SMD:R_0402_1005Metric","","","1% 1/16 W","2",""
-"R3","200k","Resistor_SMD:R_0402_1005Metric","","","1% 1/16 W","1",""
+"R3","10k","Resistor_SMD:R_0402_1005Metric","","","1% 1/16 W","1",""
 "R4,R5","51k","Resistor_SMD:R_0402_1005Metric","","","1% 1/16 W","2",""
 "R7,R8","1k","Resistor_SMD:R_0402_1005Metric","","","1% 1/16 W","2",""
 "R9","324k 0.1%","Resistor_SMD:R_0402_1005Metric","","","","1","DNP"

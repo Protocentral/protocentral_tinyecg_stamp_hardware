@@ -10554,7 +10554,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "200k"
+		(property "Value" "10k"
 			(at 40.005 124.206 90)
 			(show_name no)
 			(do_not_autoplace no)
