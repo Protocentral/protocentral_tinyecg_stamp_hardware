@@ -27,7 +27,7 @@ Open-source hardware design files for the **Protocentral tinyECG Stamp**, a 10.2
 
 ## Using the module on your board
 
-`carrier/` holds a KiCad symbol and land pattern for the module. Add `tinyECG_Stamp.kicad_sym` as a symbol library and `tinyECG_Stamp.pretty` as a footprint library, both with the nickname `tinyECG_Stamp`. Read the datasheet's land pattern and design checklist first: turned by 180°, the module shorts your supply to ground, and the module has no ESD protection parts.
+`carrier/` holds a KiCad symbol and land pattern for the module. Add `tinyECG_Stamp.kicad_sym` as a symbol library and `tinyECG_Stamp.pretty` as a footprint library, both with the nickname `tinyECG_Stamp`. Read the datasheet's land pattern and design checklist first: turned by 180°, the module shorts your supply to ground, and RL needs a 200k series resistor on your board. The electrode input network is already on the module; extra ESD diodes are optional.
 
 ## Repository layout
 
@@ -48,9 +48,13 @@ To build the module yourself, order the board with castellated holes, ENIG finis
 
 The larger tinyECG board for QT Py and XIAO is a different design: see [protocentral_tinyecg_max30001](https://github.com/Protocentral/protocentral_tinyecg_max30001).
 
-## Important notice
+## Safety and use in medical products
 
-tinyECG Stamp is a component for development, education and research. It is **not a medical device** and has no FDA, CE or FCC approval. It has **no electrical isolation**: connect electrodes to a person only when the whole system runs from a battery or is properly isolated from mains.
+tinyECG Stamp is a component for building into other products. It is not a finished medical device, and it has not been evaluated or certified to any medical standard. It has no FDA, CE or FCC approval.
+
+If you use it in a medical device, you are responsible for the safety, performance, testing and regulatory approval of that device.
+
+**The module provides no electrical isolation.** Connect electrodes to a person only when the whole system runs from a battery or is properly isolated from mains.
 
 ## License
 
