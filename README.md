@@ -8,7 +8,7 @@ Open-source hardware design files for the **Protocentral tinyECG Stamp**, a 10.2
 
 | | |
 |---|---|
-| Datasheet (preliminary) | [datasheet/protocentral-tinyecg-stamp-datasheet.pdf](datasheet/protocentral-tinyecg-stamp-datasheet.pdf) |
+| Datasheet | [datasheet/protocentral-tinyecg-stamp-datasheet.pdf](datasheet/protocentral-tinyecg-stamp-datasheet.pdf) |
 | Schematic | [hardware/protocentral-tinyecg-stamp-schematic.pdf](hardware/protocentral-tinyecg-stamp-schematic.pdf) |
 | Product page | https://protocentral.com/product/tinyecg-stamp-max30001-ecg-respiration-module/ |
 | Arduino library | https://github.com/Protocentral/protocentral_max30001_arduino_library |
